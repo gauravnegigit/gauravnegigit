@@ -1,35 +1,27 @@
-# Hi, I'm Gaurav Negi 👋
+<h1 align="center">👋 Hi, I'm Gaurav Negi</h1>
 
-**AI / GenAI Engineer | Building RAG Systems, AI Agents & Intelligent Applications**
-
-I'm a second-year Electrical Engineering undergraduate at **Motilal Nehru National Institute of Technology (MNNIT), Allahabad**. I enjoy building practical AI systems that combine LLMs, retrieval, agentic workflows, and backend engineering.
-
-My current focus is on:
-- Retrieval-Augmented Generation (RAG), GraphRAG and hybrid retrieval systems
-- Agentic AI applications using LangGraph and tool-calling workflows
-- Document intelligence, OCR, information extraction and verification
-- Building end-to-end AI products with Python, Java and modern web technologies
-- Evaluating AI systems for retrieval quality, grounding and reliability
+<p align="center">
+🎓 Second-year Electrical Engineering student at MNNIT Allahabad<br>
+💻 AI Enthusiast focused on AI systems, automation , and their evaluaions and reliability <br>
+🧠 I have built real, usable software projects .<br>
+</p>
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gauravnegigit&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravnegigit&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=gauravnegigit&theme=tokyonight&hide_border=true" />
+</p>
+
 ## 🚀 Featured Projects
 
-### 1. [RelationRAG](https://github.com/gauravnegigit/RelationRAG)
-**Comparing Vector RAG, GraphRAG and hybrid retrieval for multi-hop question answering**
-
-An experimental RAG application built around electric mobility documents to explore how graph-based relationships can improve retrieval beyond conventional vector search.
-
-- Implemented **Vector RAG** using Pinecone for semantic document retrieval.
-- Built a **GraphRAG pipeline** using Neo4j to represent entities, relationships and supporting evidence.
-- Used Gemini for entity and relation extraction from document chunks.
-- Developed graph retrieval to explore connected entities and multi-hop relationships.
-- Built a Streamlit interface to compare Vector RAG, GraphRAG and RelationRAG.
-- Included source-grounded responses and retrieval comparison metrics.
-
-**Tech:** Python · LangChain · Gemini · Pinecone · Neo4j · Streamlit
-
-### 2. [ThermaBrain](https://github.com/gauravnegigit/ThermaBrain)
+### 1. [ThermaBrain](https://github.com/gauravnegigit/ThermaBrain)
 **Agentic AI assistant for cold-chain logistics operations**
 
 A role-based AI application designed to help logistics managers and truck drivers access operational information and cold-chain standard operating procedures.
@@ -43,7 +35,7 @@ A role-based AI application designed to help logistics managers and truck driver
 
 **Tech:** Python · LangGraph · LangChain · Pinecone · SQL Server · Streamlit · DeepEval
 
-### 3. [FormFlow](https://github.com/gauravnegigit/FormFlow)
+### 2. [FormFlow](https://github.com/gauravnegigit/FormFlow)
 **AI-powered form generation, document verification and workflow automation**
 
 An end-to-end form management platform that uses AI to reduce manual form creation and verification work.
@@ -56,18 +48,19 @@ An end-to-end form management platform that uses AI to reduce manual form creati
 
 **Tech:** Python · FastAPI · Java · Spring Boot · React · MySQL · LLMs · OCR
 
-### 4. [YouTube Chatbot](https://github.com/gauravnegigit/Youtube-Chatbot)
-**Ask questions about YouTube videos using transcript-based RAG**
+### 3. [GraminHealth](YOUR_GRAMINHEALTH_REPOSITORY_LINK)
+**AI-powered rural healthcare assistant addressing the referral gap**
 
-A conversational application that retrieves relevant video transcript segments and generates answers grounded in the video content.
+A team-built healthcare platform designed to help people in rural areas access preliminary medical guidance and discover nearby healthcare facilities.
 
-- Extracts and processes YouTube transcripts.
-- Uses timestamp-aware chunking for contextual retrieval.
-- Implements semantic search and optional cross-encoder reranking.
-- Generates answers with timestamp-linked source references.
-- Supports persistent conversation history.
+- Built a multilingual voice-based interaction system supporting Hindi and English using **Sarvam AI**.
+- Implemented a hybrid RAG pipeline grounded in **WHO Emergency Triage Assessment and Treatment (ETAT) protocols**.
+- Integrated geospatial healthcare-centre discovery using MongoDB's **2dsphere indexing** to locate nearby PHCs and CHCs.
+- Generated structured **SBAR (Situation, Background, Assessment, Recommendation)** summaries to support patient referrals.
+- Designed the system to help bridge the information gap between rural patients and appropriate healthcare facilities.
+- Selected for **Phase 2 of the Smart India Hackathon 2026** through the MNNIT internal hackathon.
 
-**Tech:** Python · FastAPI · React · SQLite · RAG · Vector Search
+**Tech:** Python · RAG · LLMs · MongoDB · Voice AI
 
 ---
 
@@ -75,8 +68,8 @@ A conversational application that retrieves relevant video transcript segments a
 
 | Project | Description | Repository |
 |---|---|---|
-| **GraminHealth** | Team-built AI rural healthcare assistant featuring multilingual voice interaction, medical-protocol-based RAG and geospatial healthcare-centre discovery. | [Repository](https://github.com/gauravnegigit) |
-| **Neural Nebula** | Team competition project exploring exoplanet classification using machine learning and astronomical data. | [Repository](https://github.com/gauravnegigit/Neural-Nebula) |
+| **Youtube RAG Chatbot** | Tox21-based machine learning project involving exploratory analysis, feature engineering and toxicity prediction. | [Repository](https://github.com/gauravnegigit/youtube-chatbot) |
+| **Neural Nebula** | Competition project exploring exoplanet classification using machine learning and astronomical data. | [Repository](https://github.com/gauravnegigit/Neural-Nebula) |
 | **Botrush** | Data-centric image classification work using ResNet-18, dataset exploration and iterative labeling. | [Repository](https://github.com/gauravnegigit/Botrush) |
 | **Drug Toxicity Prediction** | Tox21-based machine learning project involving exploratory analysis, feature engineering and toxicity prediction. | [Repository](https://github.com/gauravnegigit/Drug-Toxicity) |
 
@@ -88,11 +81,6 @@ A conversational application that retrieves relevant video transcript segments a
 - **1st Place — Codesparks**, Power Surge, Avishkar 2025, Electrical Engineering Department, MNNIT.
 - **1st Place — Stratovision**, Power Surge, Avishkar 2025, AeroClub, MNNIT.
 - **1st Prize — Neural Nebula ML Competition**, as a team achievement. 
-
-## 📜 Certifications & Programs
-
-- Adobe University Hackathon 2026.
-- Summer Projects 2026 — Consulting & Analytics Club, IIT Guwahati.
 
 ---
 
@@ -112,7 +100,7 @@ Pinecone · Neo4j · MySQL · SQLite · SQL Server · MongoDB
 
 **Backend & Frontend**
 
-FastAPI · Spring Boot · React · Streamlit
+FastAPI · React · Streamlit
 
 **Tools & Evaluation**
 
