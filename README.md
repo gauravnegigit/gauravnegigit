@@ -4,6 +4,7 @@
 🎓 Second-year Electrical Engineering student at MNNIT Allahabad<br>
 💻 AI Enthusiast focused on AI systems, automation , and their evaluaions and reliability <br>
 🧠 I have built real, usable software projects .<br>
+💻 Currently focusing on applied ai and learning llm evals 
 </p>
 
 ---
@@ -11,8 +12,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gauravnegigit&theme=tokyonight&show_icons=true&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravnegigit&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="./profile/stats.svg" height="170" />
+  <img src="./profile/top-langs.svg" height="170" />
 </p>
 
 <p align="center">
